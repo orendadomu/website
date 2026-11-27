@@ -1,12 +1,12 @@
 <template>
   <div class="prices">
     <div class="prices__line app-line"></div>
-    <!-- <h2 class="app-heading">
-      {{ $t("prices_heading") }}
-    </h2> -->
     <h2 class="app-heading">
       {{ $t("prices_heading") }}
     </h2>
+    <!-- <h2 class="app-heading">
+      {{ $t("prices_heading") }}
+    </h2> -->
 
     <!-- <div class="prices__items">
       <div class="prices__item" v-for="(val, key, i) in prices_july" :key="key">
@@ -24,9 +24,11 @@
     <!-- 
     <br>
 -->
-  <p class="app-subheading color-red" style="margin-bottom: 40px">
-      ЗНИЖКА! На цю неділю (22.11) - 600$
-    </p> 
+    <p class="app-subheading color-red" style="margin-bottom: 40px">
+      ЗНИЖКА! На цю суботу (28.11) - 900$ <br>
+      1 та 2 грудня за старою вартістю - 400$ <br>
+      6 грудня - 800$
+    </p>
 
     <div class="prices__items">
       <div class="prices__item" v-for="(val, key, i) in prices" :key="key">
@@ -42,7 +44,7 @@
       </div>
     </div>
 
-    <h2 class="app-heading" style="margin-top: 40px">
+    <!-- <h2 class="app-heading" style="margin-top: 40px">
       {{ $t("prices_heading_next") }}
     </h2>
 
@@ -62,7 +64,7 @@
           <span> {{ val }}$ </span>
         </div>
       </div>
-    </div>
+    </div> -->
 
     <p class="app-subheading">
       <!-- {{ $t("prices_additional") }} <br /> -->
@@ -84,18 +86,18 @@ import { ref } from "vue";
 // };
 
 const prices = {
-  weekdays: "400",
-  friday: "800",
-  saturday: "1200",
-  sunday: "600",
+  weekdays: "500",
+  friday_sunday: "900",
+  saturday: "1300",
+  // sunday: "800",
 };
 
-const prices_december = {
-  weekdays: "450",
-  friday: "900",
-  saturday: "1500",
-  sunday: "800",
-};
+// const prices_december = {
+//   weekdays: "500",
+//   friday: "900",
+//   saturday: "1300",
+//   sunday: "900",
+// };
 
 // const prices = {
 //   weekdays: "400",
@@ -129,8 +131,8 @@ const prices_december = {
     // margin-top: $margin-big;
     margin-top: 40px;
     display: grid;
-    // grid-template-columns: 1fr 1fr 1fr;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    // grid-template-columns: 1fr 1fr 1fr 1fr;
     // grid-gap: $margin-small;
     grid-gap: $margin-big;
 
