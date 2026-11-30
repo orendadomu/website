@@ -25,9 +25,8 @@
     <br>
 -->
     <p class="app-subheading color-red" style="margin-bottom: 40px">
-      ЗНИЖКА! На цю суботу (28.11) - 900$ <br>
-      1 та 2 грудня за старою вартістю - 400$ <br>
-      6 грудня - 800$
+      ЗНИЖКА! На цей тиждень вівторок / середа - 300$, неділя - 700$ <br>
+      Новий Рік - 3500$
     </p>
 
     <div class="prices__items">
@@ -88,7 +87,7 @@ import { ref } from "vue";
 const prices = {
   weekdays: "500",
   friday_sunday: "900",
-  saturday: "1300",
+  saturday: "1400",
   // sunday: "800",
 };
 
