@@ -25,7 +25,7 @@
     <br>
 -->
     <p class="app-subheading color-red" style="margin-bottom: 40px">
-      ЗНИЖКА! На цей тиждень - неділя - 600$ <br>
+      ЗНИЖКА! На цей тиждень - понеділок / середа - 300$, Неділя - 700$ <br>
       Новий Рік - 3500$
     </p>
 
@@ -85,10 +85,11 @@ import { ref } from "vue";
 // };
 
 const prices = {
-  weekdays: "500",
-  friday_sunday: "900",
-  saturday: "1400",
-  // sunday: "800",
+  weekdays: "450",
+  // friday_sunday: "900",
+  friday: "900",
+  saturday: "1300",
+  sunday: "800",
 };
 
 // const prices_december = {
@@ -130,8 +131,8 @@ const prices = {
     // margin-top: $margin-big;
     margin-top: 40px;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    // grid-template-columns: 1fr 1fr 1fr 1fr;
+    // grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
     // grid-gap: $margin-small;
     grid-gap: $margin-big;
 
