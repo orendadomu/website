@@ -25,8 +25,7 @@
     <br>
 -->
     <p class="app-subheading color-red" style="margin-bottom: 40px">
-      ЗНИЖКА! На цей тиждень - понеділок / середа - 300$, Неділя - 700$ <br>
-      Новий Рік - 3500$
+      ЗНИЖКА! 2 січня - 1100$, 3 січня - 600$
     </p>
 
     <div class="prices__items">
@@ -85,11 +84,11 @@ import { ref } from "vue";
 // };
 
 const prices = {
-  weekdays: "450",
+  weekdays: "400",
   // friday_sunday: "900",
-  friday: "900",
-  saturday: "1300",
-  sunday: "800",
+  friday: "800",
+  saturday: "1200",
+  sunday: "700",
 };
 
 // const prices_december = {
